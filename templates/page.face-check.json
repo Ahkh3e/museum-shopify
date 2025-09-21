@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "Find related portraits",
+        "widget": "both"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
